@@ -78,7 +78,7 @@ font-size: 64px;
 text-align: center !important;}
 
 h2 {
-color: #HEX !important;
+color: #223c7b !important;
 font-size: 24px;}
 
 h3 {
@@ -116,23 +116,23 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: ##1f4b3c !important;
-color: #HEX !important;
+background: #1f4b3c !important;
+color: #a7d664 !important;
 border: none !important;
 border-radius: 0px !important;  }
 
 .badge {
-background:#235d3e !important;
-color: #HEX !important; }
+background: #1f4b3c !important;
+color: #a7d664 !important; }
  
 .navbar {
-background:#135455 !important;
-color: #HEX !important;
+background: #1f4b3c !important;
+color: #a7d664 !important;
 border: none !important;
 border-radius: 0px !important; }
 
 .navbar li a:hover {
-background:#2a7c6a !important;
+background: #2a7c6a !important;
 color: #e4a574 !important; }
 
 /* This is mobile collapable navbar color changes.
@@ -143,7 +143,7 @@ navbar-collapse is just there to hide the white line
 
 .navbar-toggle {
 border: none !important;
-background: #HEX !important; }
+background: #2a7c6a !important; }
 .navbar-collapse {
 box-shadow: none !important;
 border-top: none !important; }
@@ -152,12 +152,12 @@ border-top: none !important; }
 /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
 
 .breadcrumb {
-background:#135455 !important;
-color:#bef275 !important;
+background: #135455 !important;
+color: #bef275 !important;
 border: none !important;
 border-radius: 0px !important;} 
 .breadcrumb .active {
-color: #HEX; }
+color: #a7d664; }
  
 /* ALERTS 
 .alert is all alerts, only set this one if you want all alerts to be the same color
@@ -168,20 +168,20 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background:#088ea0 !important;
-color:#bef275 !important;
+background: #088ea0 !important;
+color: #bef275 !important;
 border: none !important;
 border-radius: 0px !important;
 text-align: center !important;  }
 .alert-warning {
-background:#e19b22 !important;
-color:#eeff82 !important;}
+background: #e19b22 !important;
+color: #eeff82 !important;}
 .alert-danger {
-background:#e19b22 !important;
-color:#eeff82 !important;}
+background: #e19b22 !important;
+color: #eeff82 !important;}
 .alert-success {
-background: #HEX !important;
-color: #HEX !important;}
+background: #22c37b !important;
+color: #eeff82 !important;}
  
 
 /*COMMENT BOX 
@@ -196,10 +196,10 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background:#of3f4a !important;
+background: #of3f4a !important;
 border: none !important;
 border-radius: 0px !important;
-color:#bef275 !important;}
+color: #bef275 !important;}
 	
 .comment {     
 background: #HEX !important;
@@ -213,9 +213,9 @@ color: #HEX !important; }
 
 input.bad {
 background: #e19b22 !important;
-color:#eeff82 !important;}
+color: #eeff82 !important;}
 input.bad a {
-color: #HEX !important; }
+color: #def275 !important; }
 
 table#player.table hr {
 display: none !important; }
@@ -230,8 +230,8 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
  
 .panel {
-background:#0f3f4a !important;
-color:#47d664 !important;
+background: #0f3f4a !important;
+color: #47d664 !important;
 border: none !important;
 border-radius: 0px !important;
 box-shadow: none !important;  }
@@ -242,22 +242,22 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background:#22c37b !important; 
+background: #22c37b !important; 
 border-radius: 0px !important; }
 
 /* ENERGY */ .progress-bar-warning { 
-background: #HEX !important;
-color: #HEX !important;}
+background: #e19b22 !important;
+color: #eeff82 !important;}
 /* HUNGER */ .progress-bar-danger { 
-background: #HEX !important;
-color: #HEX !important;}
+background: #e19b22 !important;
+color: #eeff82 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #HEX !important;
-color: #HEX !important;}
+background: #e19b22 !important;
+color: #eeff82 !important;}
 
 /* This is the text that reads Energy: X% */
 .progress div {
-color: #HEX !important; }
+color: #bef275 !important; }
 
 /* This is the background of the progress bars, aka the empty part. */
 .progress {
@@ -343,7 +343,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: #1f4b3c !important;
 color: #47d664 !important;
-border: 3px double #HEX !important;
+border: 3px double #eeffb2 !important;
 border-radius: 0px !important;  }
 
 div.left {
@@ -414,7 +414,7 @@ otherwise it can make your navbar look weird.
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('IMG LINK'); }
+content: url('https://i.ibb.co/5Xv2fnMP/Untitled1313-20261207151602.png'); }
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
@@ -435,8 +435,8 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background:#1f4b3c !important;
-color:#a7d664 !important;
+background: #1f4b3c !important;
+color: #a7d664 !important;
 border: none !important;
 border-radius: 0px !important; }
 
@@ -503,7 +503,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('IMG LINK') !important;}
+content: url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #22c37b !important; }
@@ -591,17 +591,10 @@ height: 250px; }
 /* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
 AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
 DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
-
-/* Cute Green Flying Butterfly - https://www.cursors-4u.com/cursor/cute-green-flying-butterfly */
-* {
-  cursor: url('https://cdn.cursors-4u.net/css-previews/cute-green-flying-butterfly-58dce8a0-css.webp') 0 0, auto !important;
-}
-/* End www.Cursors-4U.com Code */
-/* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
 content: "css template by katie (#106445) & jester (#187561)";
-color: #HEX;
+color: #22c37b;
 position: absolute;
 right: 15%;
 z-index: 100; }
