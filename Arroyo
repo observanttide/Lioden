@@ -1,618 +1,1011 @@
-/* jester (#187561) and katie's free css template (#106445) -
-made based off of katie's v2 free css template / should be considered v3
+@import url('font-family: 'Arvo', serif;');
 
-NOTE: THIS IS A SIMPLIFIED VERSION OF THE ORIGINAL TEMPLATE
-I'm using this for my CSS Tutorial as a simplified option for users who may not be as familiar with
-CSS as others. If you are a user familiar with CSS, you can find the full template here:
-https://github.com/jesterkatietestacc/testcss/blob/main/!%20jesterkatiefreetemp.css
+/* # 939b93 - light gray - rgb(147,155,147,1)
+# 52666c - light blue - rgb(82,102,108,1) 
+# 35514f - dark teal - rgb(53,81,79,1)
+# 54653c - light green - rgb(84,101,60,1)
+# 2f412e - dark green - rgb(47,65,46,1)
+# */
 
-if you're unsure of what something may do, or worried it may break something if you change it, feel free to leave it alone
-you can change stuff with inspect element to see if it'll help
+hr {
+display:none;
+}
 
-you can use this for commissions, for personal use, etc.
-please do not remove the credit of all the users who went into this, though.
+div.center.b {
+	color: #939b93 !important;
+}
 
-there are a lot of other codes at use here randomly strewn throughout this and various other
-codes done by the both of us.
-below is a list of ids credited with other pieces/inspiration for various things in this template
-just because a user is credited it does not mean their code is used in one specific css made with this template,
-or even present in this template version. however, these are all users who have made significant contributions to css coding
-and it's almost impossible to ignore what they've done. in some way or the other, they are present in this code
-Pandora #144118
-Kat  #94329
-tawny #251887
-Austin #43750 
-Bobcat (#79288)
-Tserin (#2230)
-Atticus (#198107) */
- 
-/* FONTS - Import from Google Fonts */
- 
-@import url('@import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap'););
- 
-body {font-family: font-family: "Tenor Sans", sans-serif;}
- 
-.topbar {font-family: font-family: "Tenor Sans", sans-serif;}
- 
-.navbar {font-family: font-family: "Tenor Sans", sans-serif;}
+span.style {
+    color: #939b93 !important;
+}
 
-/* BACKGROUNDS 
-The first one is for PC, the second is for mobile. You can also use an image in the second one
-via replacing #HEX with url('IMG LINK') center center fixed;
-BUT I recommend repeating patterns rather than full images. */
- 
-@media screen and (min-width: 601px) { 
+/*BACKGROUND*/
+
 body {
-background: url('https://images.pexels.com/photos/32795440/pexels-photo-32795440.jpeg?_gl=1*qtilv*_ga*NDA1NzEwMDk0LjE3OTYzMjUwOTk.*_ga_8JE65Q40S6*czE3OTY1OTcyMTgkbzIkZzEkdDE3OTY1OTcyMzQkajQ0JGwwJGgw) center center fixed;
-background-size: 100%;
-color: #a7d664; } }
+	background: url('https://static.lioden.com/images/dynamic/backgrounds/microburstflood.png') center center fixed;
+	position: relative;
+	background-repeat: no-repeat;
+	background-size: cover !important;
+	font-family: 'Arvo';
+	color: #939b93
+}
 
-@media screen and (max-width: 600px){
-body {
-background: #https://images.pexels.com/photos/32795440/pexels-photo-32795440.jpeg?_gl=1*qtilv*_ga*NDA1NzEwMDk0LjE3OTYzMjUwOTk.*_ga_8JE65Q40S6*czE3OTY1OTcyMTgkbzIkZzEkdDE3OTY1OTcyMzQkajQ0JGwwJGgw;
-background-size: cover;
-color: #a7d664; } }
+/* MAIN PANEL */
 
-/* SCROLL BOXES */
- 
-::-webkit-scrollbar {
-width: 7px;
-height: 7px; }
-::-webkit-scrollbar-track {
-background: #bef275;}
-::-webkit-scrollbar-thumb {
-background: #2a7c6a; } 
-/* first number is thumb, second is track, firefox only */
-:root {
-scrollbar-color: #3E3D1E #A28E6B !important;
-scrollbar-width: auto;}
- 
-/* HEADERS -
-H1 is the big header that says 'X's Den'
-H2 is not used anywhere in the default look unless you want to use it.
-H3 is used in the side bar (above the energy panel, achievement panel, etc. */
- 
-h1 {
-color: #bef275 !important;
-font-size: 64px;
-text-align: center !important;}
-
-h2 {
-color: #223c7b !important;
-font-size: 24px;}
-
-h3 {
-color: #bef275 !important;
-font-size: 18px;}
- 
-/* LINKS
-Color of links. This will affect all links on your page.
-Plan accordingly. */
- 
-a:link,
-a:visited {
-color: #22c37b !important;
-background: none !important; }
-   
-a:hover {
-color: #bef275 !important; }
- 
-/* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
-You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
-   
+/* RIGHT SIDE */
 .container.main {
-background: rgba(42, 124, 106, 0.0);
-border: none;
-box-shadow: none;
-border-radius: 5px; }
-.col-md-9 {
-background: none; } 
- 
-/* TOPBAR, NAVBAR, & BREADCRUMB 
-.topbar is the bar that shows your currency, your inbox, etc.
-.badge is the little icon that displays how many messages you have to read,
-and how many days a lioness has left until heat in caves
-.navbar is the bar that says "Den", "Crossroads", etc.
-.navbar li a:hover affects when you hover over a section of your navbar  */
- 
-.topbar {
-background: #1f4b3c !important;
-color: #a7d664 !important;
-border: none !important;
-border-radius: 0px !important;  }
+	background: rgb(47,65,46,.9);
+	border: none;
+	border-radius: 0px
+}
 
-.badge {
-background: #1f4b3c !important;
-color: #a7d664 !important; }
- 
+/* LEFT SIDE */
+.col-md-9 {
+	background: none;
+	background-size: cover !important; 
+	background-repeat: no-repeat;
+        border-right: none
+}
+
+/*LOGO. 192x120px.*/
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://i.ibb.co/2gCG1DC/tigerfishcarcass.png');
+	display: block;
+	margin-left: auto;
+	width: 120px;
+	height: px;}
+
+/*TOPBAR ("welcome back")*/
+
+.topbar {
+	background: rgb(53,81,79,1);
+	border: none;
+	border-top: none;
+	color: #939b93;
+}
+
+/* NAVBAR (Den/Crossroads/Etc.) */
+
 .navbar {
-background: #1f4b3c !important;
-color: #a7d664 !important;
-border: none !important;
-border-radius: 0px !important; }
+	background: rgb(53,81,79,1);
+	border-bottom: none;
+	color: #54653c;
+	border-radius: 0px
+}
+
+/* NAVBAR BUTTON TEXT COLOR */
+
+.navbar li a {
+	color: #939b93 !important
+}
+
+/* NAVBAR BUTTON HOVER */
 
 .navbar li a:hover {
-background: #2a7c6a !important;
-color: #e4a574 !important; }
+	background: #1b2e2d!important;
+	border-bottom: none;
+	color: #52666c !important;
+	border-radius: 0px
+}
 
-/* This is mobile collapable navbar color changes.
-toggle is the button that opens the navbar
-leave .navbar-toggle background set to #HEX to have it inherit the color of the navbar
-navbar-collapse is just there to hide the white line 
-*/
-
-.navbar-toggle {
-border: none !important;
-background: #2a7c6a !important; }
-.navbar-collapse {
-box-shadow: none !important;
-border-top: none !important; }
-
- 
-/* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
+/* BREADCRUMB (Home / Den) */
 
 .breadcrumb {
-background: #135455 !important;
-color: #bef275 !important;
-border: none !important;
-border-radius: 0px !important;} 
-.breadcrumb .active {
-color: #a7d664; }
- 
-/* ALERTS 
-.alert is all alerts, only set this one if you want all alerts to be the same color
-.alert-success is the green one you see for hunting, patrolling, etc.
-.alert-danger is red alerts, like inbox
-.alert-warning is also some other red alerts, but I can't remember which ones. keep this
-and danger the same color for best results
-(quick notice maybe? more research)*/
- 
-.alert {
-background: #088ea0 !important;
-color: #bef275 !important;
-border: none !important;
-border-radius: 0px !important;
-text-align: center !important;  }
-.alert-warning {
-background: #e19b22 !important;
-color: #eeff82 !important;}
-.alert-danger {
-background: #e19b22 !important;
-color: #eeff82 !important;}
-.alert-success {
-background: #22c37b !important;
-color: #eeff82 !important;}
- 
-
-/*COMMENT BOX 
-This is a complicated one. please read carefully
-div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
-.comment is the COMMENTS THEMSELVES
-If you want the flippy floppy colors, where one is a little darker than the other, DO NOT FILL IN ANYTHING FOR
-.comment ONLY FILL IN div#commentBox
-
-.input.bad is the icon to delete comments. you will be the only one to see this
-.input.bad a is the color of the x inside of it
-*/
-
-div#commentBox {
-background: #of3f4a !important;
-border: none !important;
-border-radius: 0px !important;
-color: #bef275 !important;}
-	
-.comment {     
-background: #HEX !important;
-border: none !important;
-border-bottom: none !important;
-border-radius: 0px !important;
-color: #HEX !important;
-text-align: center !important;}
-.text-muted { 
-color: #HEX !important; }
-
-input.bad {
-background: #e19b22 !important;
-color: #eeff82 !important;}
-input.bad a {
-color: #def275 !important; }
-
-table#player.table hr {
-display: none !important; }
-table#player.table div.xlarge { 
-margin-top: 10px !important; }
-
- 
-/* SIDE PANELS 
-
-These are the panels that contain the actual information
-on the right side of your page, so where your exp, impression, etc. bars
-are contained, where your event currency is displayed, etc. */
- 
-.panel {
-background: #0f3f4a !important;
-color: #47d664 !important;
-border: none !important;
-border-radius: 0px !important;
-box-shadow: none !important;  }
-   
-/*IMPRESSION / ALL PROGRESS Bars
-Unless you color the progress bars below, all progress bars will default
-to the colors you put here.
-Bars will also inherit the border-radius value from this one, so it's
-not needed to specify border-radius for all bars. */
-.progress-bar {
-background: #22c37b !important; 
-border-radius: 0px !important; }
-
-/* ENERGY */ .progress-bar-warning { 
-background: #e19b22 !important;
-color: #eeff82 !important;}
-/* HUNGER */ .progress-bar-danger { 
-background: #e19b22 !important;
-color: #eeff82 !important;}
-/* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #e19b22 !important;
-color: #eeff82 !important;}
-
-/* This is the text that reads Energy: X% */
-.progress div {
-color: #bef275 !important; }
-
-/* This is the background of the progress bars, aka the empty part. */
-.progress {
-background: #145969;
-color: #bef275 !important;
-border-radius: 0px !important;  }
- 
-/* CHAT 
-i had to change this due to issues.
-.s-chat-message controls backgrounds of chat, both even and odd, odd is the first
-.s-chat-message_mention controls when you get pinged.
-.s-chat-message__pinned is the pinned message
-s-chat-message_timestamp is the text that says how recently a message was posted
-*/
- 
-.s-chat-message:nth-child(even) {
-    background: #135455 !important;
-    border: none !important; }
-.s-chat-message:nth-child(odd) {
-background-color: #2a7c6a !important; }
-.s-chat-message__pinned {
-    background: #088ea0 !important;
-    color: #eeff82 !important;
-    border: none !important; }
-.s-chat-message_timestamp {
-    color: #a7d664 !important; }
-
-	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
-		background-color: #088ea0 !important;
-		border-left: 6px solid #a7d664 !important;
-		color: #bef275 !important;
-		border-top-right-radius: 5px !important;
-		border-bottom-right-radius: 5px !important;
-	}
-.s-chat-message.s-chat-message_mention a, .s-chat-message.s-chat-message_mention a:visited {
-color: #bef275 !important; }
-   
-div#chatMessageContainer {
-    border: none !important; }
-button#label_currentChannel {
-    background: #2a7c6a !important;
-    color: #a7d664 !important;
-border: none !important;
-border-radius: 5px !important; }
-
-div#lblCharacterCounter {
-color: #47d664 !important; }
-
-.s-chat-sidebar #fraChatChannelMenu,
-button.channelSwitcher, button.channelSwitcher.active {
-    background: #of3f4a !important;
-    color: #47d664 !important;
-border: none !important;
-border-radius: 5px !important;
-box-shadow: none !important; }
-
-
-#fra_chatContainer .channelMenu .channelSwitcher:hover {
-		background#HE145969;}
-html.nolayout {
-background: none !important; }
-
-/* Emote List
-Keep border-top on div.emoteList.active::before as none, otherwise you'll
-have a super weird gap between the emotelist and the little triangle*/
-
-div.emoteList.active {
-  background: #145569 !important;
-  border: 1px solid #088ea0 !important;
-  box-shadow: none !important;
+	background: #1b2e2d !important;
+        border: none;
+	border-radius: 0px
 }
-div.emoteList.active::before {
-background: #145569
-border-top: none !important;
-border: 1px solid #088ea0 !important; }
+
+/* BREADCRUMB TEXT */
+
+.breadcrumb .active {
+	color: #52666c
+}
+
+/* BUTTONS */
+
+input[type="button"] {
+        background: #1b2e2d !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #939b93 !important; 
+	text-shadow: none !important;
+}
+
+input[type="button"]:hover {
+        background: rgb(53,81,79,1) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #939b93 !important; 
+	text-shadow: none !important;
+}
+
+input[type="submit"] {
+background: rgb(53,81,79,1) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #939b93 !important;
+	text-shadow: none !important;
+}
+
+input[type="submit"]:hover {
+background: rgb(47,65,46,1) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #939b93 !important;
+	text-shadow: none !important;
+}
+
+/* BOOKMARK BUTTON */
+
+input.floatright {
+	background: #35514f  !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #939b93 !important;
+  text-shadow: none !important;
+}
+
+input.floatright:hover {
+	background: #54653c !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #939b93 !important;    
+}
+
+/* SWITCH ACCOUNT BUTTON */
+
+button.button {
+	background: #35514f;
+        border: none !important;
+	border-radius: 0px;
+  text-shadow: none !important;
+	color: #939b93 !important
+}
+
+button.button:hover{
+	background: #1b2e2d;
+        border: none !important;
+	border-radius: 0px;
+        text-shadow: none !important;
+	color: #939b93 !important
+}
+
+/* ALERTS (ie. "Your lionesses have returned from hunting!") */
+
+.alert,
+.alert-warning {
+	background: rgb(27, 46, 45,.7) !important;
+	border: none;
+	color: #8ea36f;
+	border-radius: 0px !important
+}
+
+.alert-danger {
+	background: rgb(27, 46, 45,.7) !important;
+	border: none;
+	color: #99b079;
+	border-radius: 0px !important
+}
+
+/* BIGGEST HEADER ("___"'s DEN) */
+
+h1 {
+	color: #8ea36f;
+	font-size: 30px;
+	text-align: center;
+        font-family: 'Arvo';
+}
 
 
-/* FAPA, KING DYNASTY, ETC.
-The .xsmall makes it where FAPA boxes are the same length.
-div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
-view breeding requests, view user log, and view attack history buttons */
- 
-.feature {
-background: #1f4b3c !important;
-color: #47d664 !important;
-border: 3px double #eeffb2 !important;
-border-radius: 0px !important;  }
+/* MEDIUM HEADER */
 
-div.left {
-background: #1f4b3c !important;
-color: #47d664 !important;
+h2 {
+	color: #8ea36f;
+	font-size: 12px;
+	text-align: center
+}
+
+
+/* SMALL HEADER */
+
+h3 {
+	color: #8ea36f !important;
+	font-size: 14px !important
+}
+
+/* COMMENT BOX */
+
+div#commentBox, div#makeComment, div#commentErrors {
+        border: none !important;
+        border-radius: 0px !important;
+        text-align: center;}
+
+#commentBox {
+	background: rgb(27, 46, 45,.7) !important;
+	border: none !important;
+}
+
+.comment:nth-child(even) {
+	background: rgb(53,81,79,1) !important;
+	color: #939b93 !important
+}
+
+.comment:nth-child(odd) {
+	background: rgb(53,81,79,.5)  !important;
+	color: #939b93 !important;
+}
+
+/* BY ____ ON ____ */
+small.text-muted{
+	color: #8ea36f !important
+}
+
+/* TEXT COLOR */
+div.commentText {
+	background: none !important;
+	color: #939b93
+}
+
+/* WRITING BOX */
+input#comment {
+	background: rgb(27, 46, 45,.6)!important;
+	color: #8ea36f !important;
 border: none !important;
-border-radius: 0px !important; }
+}
 
-.xsmall {
-font-size: 14px !important; }
+/* X BUTTON */
+input[type="button"].bad {
+	background: #1b2e2d !important;
+	border-radius: px !important;
+color: #939b93 !important;
+text-shadow: none !important}
+
+input[type="button"].bad:hover {
+	background: rgb(27, 46, 45,.7) !important;
+	border-radius: px !important;
+color: #939b93 !important;
+text-shadow: none !important}
+
+/* POST BUTTON */
+
+input[type="submit"].postComment:hover {
+	background: rgb(27, 46, 45,1)  !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #939b93 !important;
+text-shadow: none !important
+}
+
+/* RIGHT SIDE PANEL HEADER */
+
+.sidebar h3 {
+	color: #8ea36f !important;
+        font-size: 16px !important;
+        font-family: 'Arvo';
+}
+
+/* RIGHT SIDE PANELS */
+.panel {
+	background: rgb(27, 46, 45,1) !important;
+	box-shadow: none !important;
+	border: none !important;
+	color: #939b93 !important;
+	border-radius: 0px
+}
+
+/* ENERGY BAR BACKGROUND */
+.progress {
+	background: #35514f;
+	color: #939b93 !important;
+	border-radius: px !important
+}
+
+/* ENERGY BAR COLOR */
+.progress-bar {
+	background: #54653c;
+	color: #939b93 !important;
+	border-radius: 0px !important
+}
+
+/* ENERGY BAR COLOR */
+.progress-bar-warning {
+        background: #54653c !important;
+}
+
+/* HUNGER BAR COLOR */
+.progress-bar-danger {
+        background: #54653c !important;
+}
+
+/* EXP BAR COLOR */
+.progress-bar-success {
+        background: #54653c !important;
+}
+
+/* ENERGY BAR TEXT */
+.progress div {
+	color: #939b93 !important;
+}
+
+/* CHAT */
+
+.s-chat-message:nth-child(even) {
+	background: rgb(27, 46, 45,.7) !important;
+        color: #939b93 !important;
+	border: none !important;
+}
+
+.s-chat-message:nth-child(odd) {
+	background: rgb(27, 46, 45,.5) !important;
+        color: #939b93 !important;
+	border: none !important;
+}
+
+/* TIMESTAMPS */
+.s-chat-message_timestamp {
+	color: #8ea36f !important;
+}
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+/* PINNED MESSAGE */
+.s-chat-message__pinned {
+	background: rgb(27, 46, 45,.7) !important;
+        color: #8ea36f !important;
+	border: none !important;
+}
+
+/* MOD MESSAGE */
+#fra_chatContainer .modMessage, .s-chat-message__mod {
+        background: rgb(27, 46, 45,.7) !important;
+        color: #8ea36f;
+}
+
+/* PING */
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+	background: rgb(27, 46, 45,.7) !important;
+	color: #8ea36f;
+}
+
+/* CHANNEL BUTTON */
+button#label_currentChannel /* Channel Button ie. Main, Sales */ {
+	background: rgb(27, 46, 45,1) !important;
+        color: #939b93 !important;
+	border: none !important;
+}
+
+/* ROAR BUTTON */
+input[type="button"]:hover {
+background: rgb(27, 46, 45,1)  !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #8ea36f !important;
+text-align: center !important;
+text-shadow: none! important}
+
+/* LION INFO TABLE (Level, Stats, Territory Count, Etc.) */
+
+/* LION IMAGE */
+
+#lion_image {
+	border-radius: 12px !important;
+	overflow: hidden;
+	margin-top: 19px;
+	margin-left: 6px;
+        /*content: url('LINK')!important;*/
  
-/* LION INFO 
-Table - the background behind your table. You can make this a solid color by replacing
-rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
- 
+}
+
+#lion_image>div>img:first-child {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/ForestThicket_WetDay.png')!important;
+transform: scaleX(-1)!important;
+width: 640px!important;
+height: 500px!important; }
+
+/* PANEL BACKGROUND COLOR */
+
 .table {
-background: rgba(0, 0, 0, 0.0);
-border: none !important;
-border-collapse: separate;
-border-radius: 0px; }
+	background: rgb(27, 46, 45,.75);
+	border: none !important;
+	border-collapse: separate;
+	border-radius: 0px
+}
 
-/* .top is where your king's name is displayed
-.bottom is where your number of mutations within your pride is displayed
-th is every other header on your den, like sparring table, reclaim left lions,
-edit details, etc. */
 
-.top, .bottom, th {
-background: #135455 !important;
-color: #47d664 !important;
-border: none !important;
-border-radius: 0px !important; }
+/* HEADERS COLOR (King Name + Title, "There are _ lions with mutations in _'s pride.") */
 
-/* table.left will be used by the sections on the left of the edit your details panel once open
-.inner-table .left is used by the table that displays the names of the sections of
-info about your den, like your territory, your king's stats, etc. 
-.inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
- 
-.table .left {
-background: #1f4b3c;
-border-radius: 0px !important; }
+.top,
+.bottom,
+th {
+	background: rgb(27, 46, 45,1) !important;
+	color: #52666c !important;
+	border-radius: 0px
+}
+
+td.bottom a {
+        text-decoration: none !important
+}
+
+/* Color behind "Level, Stats, Branch, Territory" etc. */
 
 .inner-table .left {
-background: #1f4b3c !important;
-border-radius: 0px !important;  }
+	background: rgb(53,81,79,.7) !important;
+        color: #939b93;
+	border-radius: 0px
+}
+
+
+/* Color behind the number of all of the things above */
 
 .inner-table .right {
-background: #1f4b3c !important;
-border-radius: 0px !important; 
-color: #22c37b !important; } 
+	background: rgb(53,81,79,.4);
+	color:  #8ea36f;
+	border-radius: 0px !important
+}
 
+td.right {
+	border-radius: 0px !important
+}
+
+/* IGNORE */
 .right_odd {
-background: none !important; }
+	background: none !important
+}
 
-/* LION AND USER AVATAR OPACITY */
-   
-div#lion_image {
-opacity: 1.0;
-border-radius: 50%;
-overflow: hidden; }   
-table#player img {
-opacity: 1.0;
-border-radius: 50%; }
+/*CAVE/MOUND IMAGES. CHANGE 12345 to USER ID! 260x60px*/
 
-/* LIODEN LOGO REPLACER - You can use any image, but the 192x120 size works best.
-otherwise it can make your navbar look weird.
-192x120 */
-   
-div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
-display: none;}
-div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://i.ibb.co/5Xv2fnMP/Untitled1313-20261207151602.png'); }
- 
-/* TEXT BOXES & BUTTONS -
-all text boxes and buttons will be whatever color you put in here
-you can separate them, just by copy and pasting names and the css code behind it
-for example, for input to be red while everything else is white, it would look like this
-input {background: red !important;}
-textarea, select, button.button, a.btn.btn-default.button {background: white !important;} */
- 
-input, textarea, select, button.button,
-a.btn.btn-default.button {
-background: #135455X !important;
-border: none !important;
-border-radius: 0px !important;
-color:#bef275 !important;
-text-shadow: none !important; }
- 
-/* CAVE NAMES - changes the color of of where cave names are displayed */
- 
+/* CAVE BACKGROUND */
+
 .cave-grid,
 .mound-grid {
-background: #1f4b3c !important;
-color: #a7d664 !important;
-border: none !important;
-border-radius: 0px !important; }
+	background: rgb(27, 46, 45,.75);
+	border: none !important;
+	border-radius: 0px !important
+}
 
-/* CAVE & MOUND COVERS
-width: 240
-height: 120 (60 for half size - like the nesting banner)
-if you don't want these, delete this section of code.
-If you want big cave icons (like the ones here: https://images2.imgbox.com/26/21/3qjfGg8U_o.png), simply use a lioden
-bg or an image equal in size (640x500) 
-you can change the sizes on the nesting, unsorted, etc, to be the same as the other sizes, as well.
-beetle mounds are 130x80px 
-you can copy and paste for more caves or mounds than what's provided
-*/
+/* PREGGO LIONS */
+.cave-grid>img {
+content: url('https://i.ibb.co/cvsqMg4/microburstflood-caves.png')!important;
+}
 
-/* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
-div.cave-grid>img {
-content: url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png')!important;
-width: 75px;
-height: 75px; }
+/* MOUNDS. 130x80px. */
 
-/* If you want all your caves to have the same image, use this */
+/* UNCREATED MOUND */
+.mound-grid img {
+	content: url('https://static.lioden.com/images/items/Food/critterotter.png');
+	margin-bottom: 5px;
+}
 
-div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://static.lioden.com/images/items/Other/app_gregariousmarks.png')!important;
-width: 75px;
-height: 75px; }
+a[href="unsorted-beetles.php?id=28280"]>.mound-grid>img {
+	content: url('https://i.ibb.co/BTg1VwR/ottercarcass.png')!important;
+}
 
-/* This changes unsorted beetle icon */
+/* FEED ALL, PLAY ALL */
 
-div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png') !important;
-background-size: cover;
-width: 100%;
-height: auto; } 
-/* this changes ALL beetle mounds to be the same image */
-div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png') !important;
-background-size: cover;
-width: 100%;
-height: auto; } 
+.feature {
+	background: rgb(27, 46, 45,.75) !important;
+	color: #939b93 !important;
+	border: none !important;
+	border-radius: 0px !important
+}
 
-/* CAVE COMPATIBILITY
-featured-lion changes the colors behind your featured lion, literally the strip of text where 
-it says 'featured lion: NAME'
-the image src cave default changes the image behind your lion. it will not make them display decor.
+/* "King Dynasty, Pride Dynasty, Achievements, Showcase" Panels */
 
-table#pride.table controls where your lions names are shown. we're only giving a color value
-here, but you can also edit the background by adding in a background value.
-the a, and a:visited values are for links. this will make your lions names be the same color as whatever
-color you set for the text
-table#pride.table .xsmall just puts the lion subtext back to its regular size, since we edited all
-.xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
+.feature,
+div.left {
+	background: rgb(27, 46, 45,.75);
+	border: none;
+	border-radius: 0px !important
+}
 
-.featured-lion {
-background: #135455 !important;
-color: #a7d664 !important;
-border: none !important;
-border-radius: 0px !important;
-padding: 0;
-margin: 0 auto;
-max-width: 640px;
-font-weight: bold;
-font-size: 14px; }
+/* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
 
-img[src*="cave/default"] {
-content: url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png') !important;}
+.table .left {
+	background: rgb(27, 46, 45,.7);
+        border-radius: 0px
+}
 
-table#pride.table, table#pride.table a, table#pride.table a:visited {
-color: #22c37b !important; }
+/* Color behind the content of the elements listed above */
 
-table#pride.table .xsmall
-{font-size: 12px !important;}
-	
-/ * NO LINK UNDERLINE - This removes Link underlines at the links at the bottom of the page,
-and removes link underlines from edit your details */
-		
-.footer a:link, .footer a:visited, .footer a:active {
-border-bottom: none !important; }
+input,
+select,
+textarea {
+	background: rgb(27, 46, 45,.5) !important;
+	border: none !important;
+	border-radius: 0px !important;
+	color: #939b93 !important;
+	box-shadow: none !important;
+	text-shadow: none !important
+}
 
-td.bottom a, th a {
-border-bottom: none !important; }
+/* TERRITORY DESCRIPTION */
 
-/* BOXES
-do not give the box container a background.
-Box1, Box2, & Box3 can be repeated as many times as possible, just make sure you properly close them.
-box html should look like this
-<div class="boxcontainer"><div class="Box1">text</div></div>
-<div class="boxcontainer"><div class="Box3">text</div><div class="Box2">text</div></div> */
+textarea {
+	background: #2f412e !important;
+	color: #939b93 !important;
+	border: none !important;
+	font-family: 'Arvo' !important;
+	text-align: center !important;
+}
 
-.boxcontainer {
-background: none;
-height: 75px;
-padding: 0px;
-display: block;
-justify-content: center;
-transition: 1s }
-.boxcontainer:hover {
-height: 250px; }
-   
-.Box1 {
-float: left;
-background: #135455 !important;
-color: #bef275 !important;
-border: none !important;
-border-radius: 0px !important;
-padding: 5px;
-float: left;
-height: 75px;
-width: 100%;
-overflow: hidden;
-margin-bottom: 10px;
-transition: 1s }   
-.Box1:hover {
-overflow-y: auto;
-height: 250px; }
-   
-.Box2 {
-float: right;
-background: #135455 !important;
-color: #bef275 !important;
-border: none !important;
-border-radius: 0px !important;
-padding: 5px;
-float: right;
-height: 75px;
-width: 30%;
-overflow: hidden;
-margin-bottom: 10px;
-transition: 1s }   
-.Box2:hover {
-overflow-y: auto;
-height: 250px; }
-	
-.Box3 {
-float: right;
-background: #135455 !important;
-color: #bef275 !important;
-border: none !important;
-border-radius: 0px !important;
-padding: 5px;
-float: right;
-height: 75px;
-width: 65%;
-overflow: hidden;
-margin-bottom: 10px;
-transition: 1s }   
-.Box3:hover {
-overflow-y: auto;
-height: 250px; }
-	
-/* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
-AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
-DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
- 
-.breadcrumb::after {
-content: "css template by katie (#106445) & jester (#187561)";
-color: #22c37b;
+textarea:focus {
+	background: #2f412e !important;
+	color: #939b93 !important;
+	border: none !important;
+	font-family: 'Arvo' !important;
+	text-align: center !important;}
+
+/* PASSWORD */
+
+input[type="password"] {
+	background: #2f412e !important;
+	color: #939b93 !important;
+	border: none  !important;
+	text-align: center !important;
+}
+
+input[type="password"]:focus {
+	background: #2f412e !important;
+	color: #939b93 !important;
+	border: none !important;
+	text-align: center !important;
+}
+
+
+/* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
+
+.item-header {
+	background: rgb(53,81,79,1) !important;
+	color: #1b2e2d  !important;
+	border-radius: 0px !important;
+}
+
+.item {
+	background: rgb(53,81,79,.5) !important;
+	border: none !important;
+	border-radius: 0px !important
+}
+
+/* Next to Player/Avatar/Email */
+input[type="text"] {
+	background: #2f412e !important;
+	color: #939b93 !important;
+	border-radius: 5px;
+	border: none !important;
+	text-align: center !important;
+}
+
+input[type="text"]:focus {
+	background: #2f412e !important;
+	color: #939b93 !important;
+	border: none !important;
+	text-align: center !important;
+}
+
+/* ACCOUNT OPTIONS ON/OFF TOGGLE SWITCH */
+
+div.slider.round /* Background */ {
+	background: #939b93 !important
+}
+
+div.slider.round::before /* Circle Part */ {
+	background: #2f412e !important
+}
+
+/* DROPDOWN MENU */
+
+select {
+	background: #54653c !important;
+	color: #939b93 !important;
+	border: none !important;
+	font-family: 'Arvo';
+	text-align: center !important;}
+  
+select:focus {
+	background: #54653c !important;
+	color: #939b93 !important;
+	border: none !important;
+	text-align: center !important;
+}
+
+/* Copyright, Terms of Service, CoC, etc. */
+
+div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+        color: #939b93 !important;
+        text-shadow: none !important
+}
+
+/* LINK COLOR */
+
+a:link,
+a:visited {
+	color: #54653c !important
+}
+
+a:hover {
+	color: #52666c !important
+}
+
+/* Scrollbar Edits */
+::-webkit-scrollbar {
+	width: 5px;
+}
+
+::-webkit-scrollbar-track {
+	background: #2f412e;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #54653c;
+	border-radius: px;
+}
+
+/* BOXES */
+.boxContainer{
+display: flex;
+justify-content: space-between;
+}
+
+.BoxDuo {
+	background: rgb(27, 46, 45,.7);
+	height: 150px;
+	padding: 0px;
+	display: flex;
+	justify-content: center
+}
+
+.BoxDuoLeft {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #939b93;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 385px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoLeft:hover {
+	overflow-y: auto;
+}
+
+.BoxDuoRight {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #939b93;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 385px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoRight:hover {
+	overflow-y: auto;
+}
+
+.BoxDuoUneven {
+	background: none);
+	height: 150px;
+	padding: 0px;
+	display: flex;
+	justify-content: center
+}
+
+.BoxDuoLeftUneven {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #939b93;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 520px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoLeftUneven:hover {
+	overflow-y: auto;
+}
+
+.BoxDuoRightUneven {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #939b93;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 250px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoRightUneven:hover {
+	overflow-y: auto;
+}
+
+.BoxCover {
+	background: rgb(27, 46, 45,.7);
+	color: #939b93;
+	padding-bottom: 20px;
+	border: none;
+	margin: 10px;
+	height: auto;
+	width: 790px;
+	overflow: hidden;
+margin-bottom: 35px;
+}
+
+.BoxCover:hover {
+	overflow-y: auto;
+}
+
+.topbar a:link, .topbar a:visited {
+    color: #8EA36F  !important;
+}
+
+.topbar a:hover{
+    color: #77837F !important;
+}
+
+.breadcrumb:after { 
+content:'CSS by grassman (#243884) ★';
+right: 110px;
 position: absolute;
-right: 15%;
-z-index: 100; }
-		
-@media only screen and (max-width: 1199px) and (min-width: 992px)  {
-        .breadcrumb::after {
-            right: 20%;
-        }
-    }
+color: #54653c;
+font-size: auto !important;
+}
 
-    @media only screen and (max-width: 991px) and (min-width: 768px)  {
-        .breadcrumb::after {
-            right: 20%;
-        }
-    }
 
-    @media only screen and (max-width: 767px) {
-        .breadcrumb::after {
-            right: 22%;
-        }
+#pageSidebar > p > a {
+    display:none;
+}
+
+#context-chatMenu {
+background: transparent !important;
+border: none !important;
+box-shadow: none !important;
+}
+
+#chatMessagePinned.s-chat-message__pinned {
+    border-bottom-color: transparent !important;
+}
+
+#chatMessagePinned.s-chat-message__pinned .s-chat-message_content {
+    min-height: 0px;
+    margin-top: 3px !important;
+    text-indent: 0px !important;
+}
+
+/* chatbox */
+
+.s-chat-sidebar #label_currentChannel {
+	border-radius: 4px !important;
+	box-shadow: none !important;
+	text-shadow: none !important;
+	text-transform: none !important;
+}
+
+div#fraChatChannelMenu.chatMenu-container {
+	box-shadow: none !important;
+}
+
+.s-chat-message:nth-child(even) {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+.s-chat-message:nth-child(odd) {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+.s-chat-message_content {
+    display: block !important;
+    padding-left: 8px !important;
+    padding-right: 5px !important;
+}
+
+.s-chat-message_timestamp {
+	padding-left:8px;
+}
+/* player table cosmetics */
+#player.table hr {
+	visibility: hidden !important;
+	display: none !important; 
+}
+
+#player.table div.xlarge { 
+	margin-top: 20px !important; 
+}
+
+p.center.xlarge {
+	margin-top:10px !important
+}
+
+#player.table .text-muted {
+	visibility: hidden;
+	position: relative;
+}
+
+#player.table .text-muted::after {
+	content: none !important;
+	visibility: hidden;
+}
+
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(1) {
+	font-size:0px;
+}   
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(1)::after {
+	content:'Message';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(3) {
+	font-size:0px;
+}   
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(3)::after {
+	content:'Send Gift';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(5) {
+	font-size:0px;
+}
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(5)::after {
+	content:'Create Trade';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(1) {
+	font-size:0px;
+}
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(1)::after {
+	content:'View Wishlist';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+} 
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(3) {
+	font-size:0px;
+}
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(3)::after {
+	content:'View Trades';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr:nth-child(3) > td:nth-child(1) > a {
+	font-size:0px;
+}
+#player > tbody > tr:nth-child(3) > td:nth-child(1) > a::after {
+	content:'Block Member';
+	font-size:14px;
+    position:relative;
+    top:5px;
+    left:3px;
+} 
+#player > tbody > tr:nth-child(3) > td:nth-child(2) > a {
+	font-size:0px;
+}
+#player > tbody > tr:nth-child(3) > td:nth-child(2) > a::after {
+	content:'Friend Request';
+	font-size:14px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+
+/* player icons */
+img[src$="//static.lioden.com/images/layout/icon_den_message.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_gift.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_trade.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_wishlist.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_viewtrade.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_block.png"]{
+   display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_friend.png"]{
+ display: none;
+}
+
+/* showcase */
+.dynastylist {
+	width: 20%;
+}
+
+@media only screen and (min-width: 601px) {
+    .dynastylist h3 {
+        font-size: 15px !important;
     }
+}
+
+img[src$="den_ancestors.png"] {
+	content: url('https://static.lioden.com/images/items/Other/TurtleEggs.png');
+	width: 100% !important;
+	max-width: 80px !important;
+} 
+
+img[src$="ancestorsfem.png"] {
+	content: url('https://static.lioden.com/images/items/Food/bream.png');
+	width: 100% !important;
+	max-width: 80px !important;
+}
+
+img[src$="den_achievements.png"] {
+	content: url('https://static.lioden.com/images/items/Food/crocodilecarcass.png');
+	width: 100% !important;
+	max-width: 80px !important;
+}
+
+img[src$="den_showcase.png"] {
+	content: url('https://static.lioden.com/images/items/Food/nyangatrout.png');
+	width: 100% !important;
+	max-width: 80px !important;
+}
+
+img[src$="den_beetlebook.png"] {
+	content: url('https://static.lioden.com/images/items/Food/snakeeggs.png');
+	width: 100% !important; 
+	max-width: 80px !important;
+}
+
+.col-xs-10{
+    color: #1A2F2D !important;
+    text-shadow: none !important
+}
+
+/* social media icons */
+img[src$="iconFB.png"] {
+	content: url('https://static.lioden.com/images/items/Food/vundu.png');
+	width: 30% !important;
+}
+
+img[src$="iconTwit.png"] {
+	content: url('https://static.lioden.com/images/items/Food/twigsnakecarcass.png');
+	width: 30% !important;
+}
+
+img[src$="iconInsta.png"] {
+	content: url('https://static.lioden.com/images/items/Food/africanshcatfish.png');
+	width: 30% !important;
+}
