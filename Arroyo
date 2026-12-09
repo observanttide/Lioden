@@ -1,4 +1,4 @@
-@import url('font-family: 'Arvo', serif;');
+@import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Yuyu&display=swap');
 
 /* # 939b93 - light gray - rgb(147,155,147,1)
 # 52666c - light blue - rgb(82,102,108,1) 
@@ -26,7 +26,7 @@ body {
 	position: relative;
 	background-repeat: no-repeat;
 	background-size: cover !important;
-	font-family: 'Arvo';
+	font-family: 'Yuyu';
 	color: #939b93
 }
 
@@ -195,7 +195,7 @@ h1 {
 	color: #8ea36f;
 	font-size: 30px;
 	text-align: center;
-        font-family: 'Arvo';
+        font-family: 'Yuyu';
 }
 
 
@@ -283,7 +283,7 @@ text-shadow: none !important
 .sidebar h3 {
 	color: #8ea36f !important;
         font-size: 16px !important;
-        font-family: 'Arvo';
+        font-family: 'Yuyu';
 }
 
 /* RIGHT SIDE PANELS */
@@ -469,7 +469,7 @@ td.right {
 
 /* PREGGO LIONS */
 .cave-grid>img {
-content: url('https://i.ibb.co/cvsqMg4/microburstflood-caves.png')!important;
+content: url('https://i.ibb.co/tMtpsVFR/Untitled1316-20261208161759.png')!important;
 }
 
 
@@ -477,12 +477,12 @@ content: url('https://i.ibb.co/cvsqMg4/microburstflood-caves.png')!important;
 
 /* UNCREATED MOUND */
 .mound-grid img {
-	content: url('https://static.lioden.com/images/items/Food/critterotter.png');
+	content: url('https://static.lioden.com/images/items/Beetles/beetleproagoderusrangifergreen.png');
 	margin-bottom: 5px;
 }
 
-a[href="unsorted-beetles.php?id=28280"]>.mound-grid>img {
-	content: url('https://i.ibb.co/BTg1VwR/ottercarcass.png')!important;
+a[href="unsorted-beetles.php?id=378623"]>.mound-grid>img {
+	content: url('https://static.lioden.com/images/items/Beetles/beetlesternotomisstrandicyan.png')!important;
 }
 
 /* FEED ALL, PLAY ALL */
@@ -529,7 +529,7 @@ textarea {
 	background: #2f412e !important;
 	color: #939b93 !important;
 	border: none !important;
-	font-family: 'Arvo' !important;
+	font-family: 'Yuyu' !important;
 	text-align: center !important;
 }
 
@@ -537,7 +537,7 @@ textarea:focus {
 	background: #2f412e !important;
 	color: #939b93 !important;
 	border: none !important;
-	font-family: 'Arvo' !important;
+	font-family: 'Yuyu' !important;
 	text-align: center !important;}
 
 /* PASSWORD */
@@ -574,7 +574,7 @@ input[type="password"]:focus {
 /* Next to Player/Avatar/Email */
 input[type="text"] {
 	background: #2f412e !important;
-	color: #939b93 !important;
+	color: #39b98a !important;
 	border-radius: 5px;
 	border: none !important;
 	text-align: center !important;
@@ -601,14 +601,14 @@ div.slider.round::before /* Circle Part */ {
 
 select {
 	background: #54653c !important;
-	color: #939b93 !important;
+	color: #39b98a !important;
 	border: none !important;
-	font-family: 'Arvo';
+	font-family: 'Yuyu';
 	text-align: center !important;}
   
 select:focus {
 	background: #54653c !important;
-	color: #939b93 !important;
+	color: #39b98a !important;
 	border: none !important;
 	text-align: center !important;
 }
@@ -764,7 +764,7 @@ margin-bottom: 35px;
 }
 
 .breadcrumb:after { 
-content:'CSS by grassman (#243884) ★';
+content:'Welcomr to the Arroyo Pride!';
 right: 110px;
 position: absolute;
 color: #54653c;
@@ -960,31 +960,31 @@ img[src$="//static.lioden.com/images/layout/icon_den_friend.png"]{
 }
 
 img[src$="den_ancestors.png"] {
-	content: url('https://static.lioden.com/images/items/Other/TurtleEggs.png');
+	content: url('https://static.lioden.com/images/items/Decoration/peachfacedlovebird.png');
 	width: 100% !important;
 	max-width: 80px !important;
 } 
 
 img[src$="ancestorsfem.png"] {
-	content: url('https://static.lioden.com/images/items/Food/bream.png');
+	content: url('https://static.lioden.com/images/items/Decoration/redheadedlovebird.png');
 	width: 100% !important;
 	max-width: 80px !important;
 }
 
 img[src$="den_achievements.png"] {
-	content: url('https://static.lioden.com/images/items/Food/crocodilecarcass.png');
+	content: url('https://static.lioden.com//images/items/Decoration/lovebirdrosyfaced.png');
 	width: 100% !important;
 	max-width: 80px !important;
 }
 
 img[src$="den_showcase.png"] {
-	content: url('https://static.lioden.com/images/items/Food/nyangatrout.png');
+	content: url('https://static.lioden.com//images/items/Decoration/fischerlovebird.png');
 	width: 100% !important;
 	max-width: 80px !important;
 }
 
 img[src$="den_beetlebook.png"] {
-	content: url('https://static.lioden.com/images/items/Food/snakeeggs.png');
+	content: url('https://static.lioden.com/images/items/Decoration/deertushlovebirds.png');
 	width: 100% !important; 
 	max-width: 80px !important;
 }
@@ -992,20 +992,4 @@ img[src$="den_beetlebook.png"] {
 .col-xs-10{
     color: #1A2F2D !important;
     text-shadow: none !important
-}
-
-/* social media icons */
-img[src$="iconFB.png"] {
-	content: url('https://static.lioden.com/images/items/Food/vundu.png');
-	width: 30% !important;
-}
-
-img[src$="iconTwit.png"] {
-	content: url('https://static.lioden.com/images/items/Food/twigsnakecarcass.png');
-	width: 30% !important;
-}
-
-img[src$="iconInsta.png"] {
-	content: url('https://static.lioden.com/images/items/Food/africanshcatfish.png');
-	width: 30% !important;
 }
